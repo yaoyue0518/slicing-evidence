@@ -1,0 +1,19 @@
+__pycache__/
+*.py[cod]
+*.class
+.venv/
+.env*
+.DS_Store
+out/
+.cache/
+*.log
+*.aux
+*.tmp
+
+# Local editors and coverage
+.idea/
+.vscode/
+.pytest_cache/
+.coverage
+htmlcov/
+Thumbs.db
