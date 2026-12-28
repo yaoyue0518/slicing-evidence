@@ -1,0 +1,1508 @@
+{
+  "quote": {
+    "input_count": 200,
+    "variants": {
+      "original": {
+        "label": "原程序",
+        "valid": true,
+        "warning": true,
+        "preserves_warning": true,
+        "A": true,
+        "B": true,
+        "full": true,
+        "first_matches": 200,
+        "full_matches": 200,
+        "matches_by_user": {
+          "regular": 100,
+          "vip": 100
+        },
+        "regular_first": 11,
+        "vip_first": 9,
+        "vip_three": [
+          9,
+          10,
+          11
+        ],
+        "first_difference": null
+      },
+      "plus_one": {
+        "label": "第 7 行用 p + 1",
+        "valid": true,
+        "warning": true,
+        "preserves_warning": true,
+        "A": true,
+        "B": false,
+        "full": false,
+        "first_matches": 200,
+        "full_matches": 2,
+        "matches_by_user": {
+          "regular": 1,
+          "vip": 1
+        },
+        "regular_first": 11,
+        "vip_first": 9,
+        "vip_three": [
+          9,
+          9,
+          9
+        ],
+        "first_difference": {
+          "vip": false,
+          "n": 2,
+          "occurrence": 2,
+          "expected": 12,
+          "actual": 11
+        }
+      },
+      "rate_12": {
+        "label": "第 2 行初值改为 12",
+        "valid": true,
+        "warning": true,
+        "preserves_warning": true,
+        "A": false,
+        "B": true,
+        "full": false,
+        "first_matches": 100,
+        "full_matches": 100,
+        "matches_by_user": {
+          "regular": 0,
+          "vip": 100
+        },
+        "regular_first": 13,
+        "vip_first": 9,
+        "vip_three": [
+          9,
+          10,
+          11
+        ],
+        "first_difference": {
+          "vip": false,
+          "n": 1,
+          "occurrence": 1,
+          "expected": 11,
+          "actual": 13
+        }
+      },
+      "no_annotation": {
+        "label": "第 2 行去掉 @Nullable",
+        "valid": true,
+        "warning": false,
+        "preserves_warning": false,
+        "A": true,
+        "B": true,
+        "full": true,
+        "first_matches": 200,
+        "full_matches": 200,
+        "matches_by_user": {
+          "regular": 100,
+          "vip": 100
+        },
+        "regular_first": 11,
+        "vip_first": 9,
+        "vip_three": [
+          9,
+          10,
+          11
+        ],
+        "first_difference": null
+      },
+      "no_override": {
+        "label": "删除第 5 行",
+        "valid": true,
+        "warning": true,
+        "preserves_warning": true,
+        "A": false,
+        "B": false,
+        "full": false,
+        "first_matches": 100,
+        "full_matches": 100,
+        "matches_by_user": {
+          "regular": 100,
+          "vip": 0
+        },
+        "regular_first": 11,
+        "vip_first": 11,
+        "vip_three": [
+          11,
+          12,
+          13
+        ],
+        "first_difference": {
+          "vip": true,
+          "n": 1,
+          "occurrence": 1,
+          "expected": 9,
+          "actual": 11
+        }
+      },
+      "missing_declaration": {
+        "label": "删除第 4 行",
+        "valid": false,
+        "warning": null,
+        "preserves_warning": false,
+        "error": "变量 p 未声明",
+        "A": false,
+        "B": false,
+        "full": false
+      },
+      "merged_declaration": {
+        "label": "删除第 4 行，第 5 行改为 int p = 8;",
+        "valid": true,
+        "warning": null,
+        "preserves_warning": false,
+        "A": false,
+        "B": true,
+        "full": false,
+        "first_matches": 100,
+        "full_matches": 100,
+        "matches_by_user": {
+          "regular": 0,
+          "vip": 100
+        },
+        "regular_first": 9,
+        "vip_first": 9,
+        "vip_three": [
+          9,
+          10,
+          11
+        ],
+        "first_difference": {
+          "vip": false,
+          "n": 1,
+          "occurrence": 1,
+          "expected": 11,
+          "actual": 9
+        }
+      },
+      "multiply": {
+        "label": "第 7 行用 p * i",
+        "valid": true,
+        "warning": true,
+        "preserves_warning": true,
+        "A": false,
+        "B": false,
+        "full": false,
+        "first_matches": 0,
+        "full_matches": 0,
+        "matches_by_user": {
+          "regular": 0,
+          "vip": 0
+        },
+        "regular_first": 10,
+        "vip_first": 8,
+        "vip_three": [
+          8,
+          16,
+          24
+        ],
+        "first_difference": {
+          "vip": false,
+          "n": 1,
+          "occurrence": 1,
+          "expected": 11,
+          "actual": 10
+        }
+      }
+    },
+    "projection": {
+      "full_candidates": [
+        "original",
+        "no_annotation"
+      ],
+      "A_candidates": [
+        "original",
+        "plus_one",
+        "no_annotation"
+      ],
+      "full_implies_A": true
+    },
+    "slicing": {
+      "vip": true,
+      "n": 3,
+      "criterion": "8.emit#2",
+      "output": [
+        9,
+        10,
+        11
+      ],
+      "static_data": {
+        "4.p": [
+          "2.rate"
+        ],
+        "5.test": [
+          "3.vip"
+        ],
+        "6.test": [
+          "6.init",
+          "6.step",
+          "3.n"
+        ],
+        "6.step": [
+          "6.init",
+          "6.step"
+        ],
+        "7.y": [
+          "4.p",
+          "5.p",
+          "6.init",
+          "6.step"
+        ],
+        "8.emit": [
+          "7.y"
+        ]
+      },
+      "static_control": {
+        "5.p": "5.test",
+        "6.step": "6.test",
+        "7.y": "6.test",
+        "8.emit": "6.test"
+      },
+      "static_nodes": [
+        "2.rate",
+        "3.n",
+        "3.vip",
+        "4.p",
+        "5.p",
+        "5.test",
+        "6.init",
+        "6.step",
+        "6.test",
+        "7.y",
+        "8.emit"
+      ],
+      "static_lines": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "covered_nodes": [
+        "2.rate",
+        "3.n",
+        "3.vip",
+        "4.p",
+        "5.p",
+        "5.test",
+        "6.init",
+        "6.step",
+        "6.test",
+        "7.y",
+        "8.emit"
+      ],
+      "covered_lines": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "intersection_nodes": [
+        "2.rate",
+        "3.n",
+        "3.vip",
+        "4.p",
+        "5.p",
+        "5.test",
+        "6.init",
+        "6.step",
+        "6.test",
+        "7.y",
+        "8.emit"
+      ],
+      "intersection_lines": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "trace": {
+        "2.rate#1": {
+          "value": 10,
+          "data": {},
+          "control": null
+        },
+        "3.vip#1": {
+          "value": true,
+          "data": {},
+          "control": null
+        },
+        "3.n#1": {
+          "value": 3,
+          "data": {},
+          "control": null
+        },
+        "4.p#1": {
+          "value": 10,
+          "data": {
+            "rate": "2.rate#1"
+          },
+          "control": null
+        },
+        "5.test#1": {
+          "value": true,
+          "data": {
+            "vip": "3.vip#1"
+          },
+          "control": null
+        },
+        "5.p#1": {
+          "value": 8,
+          "data": {},
+          "control": "5.test#1"
+        },
+        "6.init#1": {
+          "value": 1,
+          "data": {},
+          "control": null
+        },
+        "6.test#1": {
+          "value": true,
+          "data": {
+            "i": "6.init#1",
+            "n": "3.n#1"
+          },
+          "control": null
+        },
+        "7.y#1": {
+          "value": 9,
+          "data": {
+            "p": "5.p#1",
+            "i": "6.init#1"
+          },
+          "control": "6.test#1"
+        },
+        "8.emit#1": {
+          "value": 9,
+          "data": {
+            "y": "7.y#1"
+          },
+          "control": "6.test#1"
+        },
+        "6.step#1": {
+          "value": 2,
+          "data": {
+            "i": "6.init#1"
+          },
+          "control": "6.test#1"
+        },
+        "6.test#2": {
+          "value": true,
+          "data": {
+            "i": "6.step#1",
+            "n": "3.n#1"
+          },
+          "control": null
+        },
+        "7.y#2": {
+          "value": 10,
+          "data": {
+            "p": "5.p#1",
+            "i": "6.step#1"
+          },
+          "control": "6.test#2"
+        },
+        "8.emit#2": {
+          "value": 10,
+          "data": {
+            "y": "7.y#2"
+          },
+          "control": "6.test#2"
+        },
+        "6.step#2": {
+          "value": 3,
+          "data": {
+            "i": "6.step#1"
+          },
+          "control": "6.test#2"
+        },
+        "6.test#3": {
+          "value": true,
+          "data": {
+            "i": "6.step#2",
+            "n": "3.n#1"
+          },
+          "control": null
+        },
+        "7.y#3": {
+          "value": 11,
+          "data": {
+            "p": "5.p#1",
+            "i": "6.step#2"
+          },
+          "control": "6.test#3"
+        },
+        "8.emit#3": {
+          "value": 11,
+          "data": {
+            "y": "7.y#3"
+          },
+          "control": "6.test#3"
+        },
+        "6.step#3": {
+          "value": 4,
+          "data": {
+            "i": "6.step#2"
+          },
+          "control": "6.test#3"
+        },
+        "6.test#4": {
+          "value": false,
+          "data": {
+            "i": "6.step#3",
+            "n": "3.n#1"
+          },
+          "control": null
+        }
+      },
+      "dynamic_events": [
+        "3.vip#1",
+        "3.n#1",
+        "5.test#1",
+        "5.p#1",
+        "6.init#1",
+        "6.test#1",
+        "6.step#1",
+        "6.test#2",
+        "7.y#2",
+        "8.emit#2"
+      ],
+      "dynamic_lines": [
+        3,
+        5,
+        6,
+        7,
+        8
+      ]
+    }
+  },
+  "cases": {
+    "calls": {
+      "shared": [
+        "rate",
+        "tax"
+      ],
+      "matched": [
+        "rate"
+      ],
+      "target": "a",
+      "pairs": [
+        [
+          "rate",
+          "a"
+        ],
+        [
+          "tax",
+          "b"
+        ]
+      ]
+    },
+    "union": {
+      "subsets": 8,
+      "rows": [
+        {
+          "label": "原程序",
+          "kept": [
+            1,
+            2,
+            3
+          ],
+          "values": [
+            2,
+            1
+          ]
+        },
+        {
+          "label": "S_T",
+          "kept": [
+            2
+          ],
+          "values": [
+            2,
+            2
+          ]
+        },
+        {
+          "label": "S_F",
+          "kept": [
+            1
+          ],
+          "values": [
+            1,
+            1
+          ]
+        },
+        {
+          "label": "S_T ∪ S_F",
+          "kept": [
+            1,
+            2
+          ],
+          "values": [
+            3,
+            3
+          ]
+        }
+      ]
+    },
+    "greedy": {
+      "parameters": {
+        "initial": 0,
+        "assign": 2,
+        "b": [
+          0,
+          1
+        ],
+        "c": [
+          1,
+          2
+        ],
+        "protect": [
+          "A"
+        ],
+        "order": [
+          "A",
+          "B",
+          "C"
+        ]
+      },
+      "target": 2,
+      "terminals": {
+        "": 0,
+        "A": 2,
+        "B": 1,
+        "C": 0,
+        "AB": 2,
+        "AC": 2,
+        "BC": 2,
+        "ABC": 2
+      },
+      "free": {
+        "kept": "BC",
+        "locked": [],
+        "steps": [
+          {
+            "before": "ABC",
+            "delete": "A",
+            "value": 2,
+            "accepted": true,
+            "candidate": "BC"
+          },
+          {
+            "before": "BC",
+            "delete": "B",
+            "value": 0,
+            "accepted": false,
+            "candidate": "C"
+          },
+          {
+            "before": "BC",
+            "delete": "C",
+            "value": 1,
+            "accepted": false,
+            "candidate": "B"
+          },
+          {
+            "before": "BC",
+            "delete": "B",
+            "value": 0,
+            "accepted": false,
+            "candidate": "C"
+          },
+          {
+            "before": "BC",
+            "delete": "C",
+            "value": 1,
+            "accepted": false,
+            "candidate": "B"
+          }
+        ],
+        "minimum": 1,
+        "optima": [
+          "A"
+        ]
+      },
+      "protected": {
+        "kept": "A",
+        "locked": [
+          "A"
+        ],
+        "steps": [
+          {
+            "before": "ABC",
+            "delete": "B",
+            "value": 2,
+            "accepted": true,
+            "candidate": "AC"
+          },
+          {
+            "before": "AC",
+            "delete": "C",
+            "value": 2,
+            "accepted": true,
+            "candidate": "A"
+          }
+        ],
+        "minimum": 1,
+        "optima": [
+          "A"
+        ]
+      },
+      "orders": [
+        [
+          "ABC",
+          "BC",
+          "A"
+        ],
+        [
+          "ACB",
+          "BC",
+          "A"
+        ],
+        [
+          "BAC",
+          "A",
+          "A"
+        ],
+        [
+          "BCA",
+          "A",
+          "A"
+        ],
+        [
+          "CAB",
+          "A",
+          "A"
+        ],
+        [
+          "CBA",
+          "A",
+          "A"
+        ]
+      ]
+    },
+    "prediction": {
+      "exact": false,
+      "lcs": 9,
+      "f1": 0.9473684210526315
+    }
+  },
+  "literature": {
+    "reported": {
+      "orbs": {
+        "url": "https://www.cs.loyola.edu/~binkley/papers/fse14.pdf#page=7",
+        "location": "Binkley et al. (2014), PDF pp. 7–8, Tables 2 and 3, §6.1–6.3, first two columns only",
+        "target": "Bash 4.2, arith.tests, expr.c:1393, val",
+        "files": {
+          "variables.c": {
+            "physical": 4793,
+            "sloc": 3509,
+            "executable": 1590,
+            "executed": 607
+          },
+          "parse.y": {
+            "physical": 6011,
+            "sloc": 4531,
+            "executable": 2393,
+            "executed": 753
+          }
+        },
+        "full": {
+          "observations": 80425,
+          "deleted": 9417,
+          "compilations": 42793,
+          "executions": 5370,
+          "kept_sloc": {
+            "variables.c": 578,
+            "parse.y": 795
+          }
+        },
+        "prefix": {
+          "observations": 100,
+          "deleted": 9927,
+          "compilations": 34947,
+          "executions": 4362,
+          "kept_sloc": {
+            "variables.c": 449,
+            "parse.y": 422
+          }
+        },
+        "reference": {
+          "physical": 10804,
+          "extra_deleted": 510,
+          "full": {
+            "physical_pct": 13,
+            "sloc_pct": 17
+          },
+          "prefix": {
+            "physical_pct": 8,
+            "sloc_pct": 11
+          }
+        }
+      },
+      "qses": {
+        "url": "https://qstievenart.gitlab.io/pdfs/jss2023.pdf#page=12",
+        "location": "Stiévenart et al. (2023), author PDF pp. 10–12 (§4.1, RQ1) and pp. 16, 18 (RQ2), published counts",
+        "programs": 62,
+        "slices": 2741,
+        "unchanged": 1479,
+        "max_added": 872,
+        "closure_sloc": 1282946,
+        "qses_sloc": 1900340,
+        "added_brace_lines": 582347,
+        "closure_mean_pct": 48.2,
+        "qses_mean_pct": 49.9,
+        "occurrences": {
+          "total": 35047,
+          "declarations": 24220
+        },
+        "distinct_text": {
+          "total": 977,
+          "declarations": 484
+        },
+        "orbs_pairs": {
+          "shorter": 2437,
+          "equal": 296,
+          "longer": 8
+        },
+        "not_reached": 713,
+        "reference": {
+          "changed": 1262,
+          "mean_added_if_changed": 28,
+          "nonbrace_sloc": 1317993,
+          "occurrence_decl_pct": 69,
+          "distinct_decl_pct": 49,
+          "executable_occurrences": 10827,
+          "covered": {
+            "total": 2028,
+            "shorter": 1724,
+            "equal": 296,
+            "longer": 8
+          },
+          "coverage_pct": 74
+        }
+      },
+      "fault": {
+        "url": "https://mpi-softsec.github.io/papers/EMSE21-slicing.pdf#page=35",
+        "location": "Soremekun et al. (2021), author PDF pp. 17–20, 35, Table 2 # Buggy Programs, §4.4, Table 10 MULT (unparenthesized)",
+        "benchmarks": {
+          "SIR-MULT": {
+            "versions": {
+              "tcas": 37,
+              "print_tokens": 3,
+              "print_tokens2": 8,
+              "tot_info": 18,
+              "schedule": 4,
+              "schedule2": 4
+            },
+            "slicing": "0.8357",
+            "tarantula": "0.8214"
+          },
+          "IntroClass-MULT": {
+            "versions": {
+              "checksum": 1,
+              "digits": 2,
+              "grade": 5,
+              "median": 2,
+              "smallest": 1,
+              "syllables": 3
+            },
+            "slicing": "0.5487",
+            "tarantula": "0.8324"
+          }
+        },
+        "Programs": {
+          "slicing": "0.6922",
+          "tarantula": "0.8269"
+        },
+        "Bugs": {
+          "slicing": "0.7840",
+          "tarantula": "0.7878"
+        },
+        "reference": {
+          "versions": 88,
+          "SIR-MULT": 74,
+          "IntroClass-MULT": 14
+        }
+      },
+      "specimin": {
+        "url": "https://kelloggm.github.io/martinjkellogg.com/papers/issta25-camera-ready.pdf#page=13",
+        "location": "Nguyen et al. (2025), PDF pp. 12–17, Table 1 (Kind and Pr.?), Table 2 (Output LoC, Preserved?), §6.5.1, §6.6",
+        "history": {
+          "FP": {
+            "both": [
+              "JDK-8319461",
+              "JDK-8288590",
+              "NA-97",
+              "NA-102",
+              "NA-103",
+              "NA-323",
+              "NA-347",
+              "CF-1291",
+              "CF-3022",
+              "CF-3619",
+              "CF-4614",
+              "CF-6077"
+            ],
+            "exact_only": [
+              "NA-705"
+            ],
+            "neither": [
+              "CF-3032"
+            ]
+          },
+          "Cr": {
+            "both": [
+              "NA-176",
+              "NA-389",
+              "NA-791",
+              "CF-689",
+              "CF-691",
+              "CF-3020",
+              "CF-3021",
+              "CF-3850",
+              "CF-6019",
+              "CF-6030",
+              "CF-6060",
+              "CF-6282",
+              "CF-6388"
+            ],
+            "exact_only": [],
+            "neither": [
+              "CF-577"
+            ]
+          }
+        },
+        "single_file": {
+          "CF-4614": {
+            "specimin": 14,
+            "perses": 14
+          },
+          "NA-323": {
+            "specimin": 27,
+            "perses": 8
+          },
+          "CF-577": {
+            "specimin": null,
+            "perses": 32
+          },
+          "CF-689": {
+            "specimin": 132,
+            "perses": 90
+          },
+          "CF-691": {
+            "specimin": 151,
+            "perses": 167
+          }
+        },
+        "compilation": {
+          "projects": {
+            "Defects4J": 16,
+            "GitHub": 16
+          },
+          "signatures": 49577,
+          "compiled": 36175,
+          "crashed": 7214,
+          "uncompilable": 6188
+        },
+        "reference": {
+          "issues": 28,
+          "approximate": 25,
+          "exact": 26,
+          "projects": 32,
+          "compile_pct": 73.0
+        }
+      },
+      "corex": {
+        "url": "https://people.ece.ubc.ca/~mjulia/publications/2026_CoReX_ICSE.pdf#page=9",
+        "location": "Badihi & Rubin (2026), PDF pp. 5, 8–10, Table 1, Table 2 #Failures, Table 3 Avg. Size, Table 5 R (%)",
+        "failures": {
+          "Defects4J": {
+            "D1": 23,
+            "D2": 95,
+            "D3": 49,
+            "D4": 63,
+            "D5": 26,
+            "D6": 22
+          },
+          "LibRench": {
+            "Client-Libraries": 8
+          }
+        },
+        "steps": {
+          "Defects4J": {
+            "trace": 36025,
+            "sync": 17156,
+            "corex": 185,
+            "inpress": 72
+          },
+          "LibRench": {
+            "trace": 31743,
+            "sync": 13782,
+            "corex": 1145,
+            "inpress": 342
+          },
+          "All": {
+            "trace": 33884,
+            "sync": 15469,
+            "corex": 665,
+            "inpress": 207
+          }
+        },
+        "survey": {
+          "S1": {
+            "participants": 9,
+            "corex": 100,
+            "inpress": 67
+          },
+          "S2": {
+            "participants": 9,
+            "corex": 100,
+            "inpress": 71
+          },
+          "S3": {
+            "participants": 9,
+            "corex": 100,
+            "inpress": 57
+          },
+          "S4": {
+            "participants": 9,
+            "corex": 100,
+            "inpress": 80
+          },
+          "S5": {
+            "participants": 10,
+            "corex": 86,
+            "inpress": 57
+          },
+          "S6": {
+            "participants": 9,
+            "corex": 100,
+            "inpress": 57
+          }
+        },
+        "reference": {
+          "participants": 55,
+          "failures": 286,
+          "recall_pct": {
+            "corex": 98,
+            "inpress": 65
+          }
+        }
+      },
+      "thin": {
+        "url": "https://manu.sridharan.net/files/pldi07.pdf#page=9",
+        "location": "Sridharan et al. (2007), PDF pp. 8–9, Table 2, Thin and Trad. (inspected statements)",
+        "cases": {
+          "nanoxml-1": {
+            "thin": 12,
+            "traditional": 32
+          },
+          "nanoxml-2": {
+            "thin": 25,
+            "traditional": 113
+          },
+          "nanoxml-3": {
+            "thin": 29,
+            "traditional": 123
+          },
+          "nanoxml-4": {
+            "thin": 12,
+            "traditional": 33
+          },
+          "nanoxml-5": {
+            "thin": 35,
+            "traditional": 156
+          },
+          "nanoxml-6": {
+            "thin": 12,
+            "traditional": 52
+          },
+          "jtopas-1": {
+            "thin": 1,
+            "traditional": 1
+          },
+          "jtopas-2": {
+            "thin": 2,
+            "traditional": 2
+          },
+          "ant-1": {
+            "thin": 2,
+            "traditional": 2
+          },
+          "ant-2": {
+            "thin": 4,
+            "traditional": 5
+          },
+          "ant-3": {
+            "thin": 34,
+            "traditional": 55
+          },
+          "ant-4": {
+            "thin": 3,
+            "traditional": 3
+          },
+          "xml-security-1": {
+            "thin": 2,
+            "traditional": 2
+          }
+        },
+        "reference": {
+          "ratio": 3.3
+        }
+      },
+      "nd": {
+        "url": "https://aashishyadavally.github.io/assets/pdf/pub-fse2024.pdf#page=9",
+        "location": "Yadavally et al. (2024), PDF pp. 8–9, §5.1.3, §5.2.2, §5.3, Table 1, executable Python programs, B6",
+        "exact_match_pct": 81.3,
+        "rouge_l_f1_pct": 95.4
+      }
+    },
+    "derived": {
+      "orbs": {
+        "physical": 10804,
+        "sloc": 8040,
+        "executed": 1360,
+        "executable": 3983,
+        "coverage_pct": 34.145116746171226,
+        "full": {
+          "kept_physical": 1387,
+          "kept_sloc": 1373,
+          "physical_pct": 12.837837837837839,
+          "sloc_pct": 17.077114427860696
+        },
+        "prefix": {
+          "kept_physical": 877,
+          "kept_sloc": 871,
+          "physical_pct": 8.117363939281747,
+          "sloc_pct": 10.833333333333334
+        },
+        "extra_deleted": 510
+      },
+      "qses": {
+        "added": 617394,
+        "nonbrace_sloc": 1317993,
+        "changed": 1262,
+        "mean_added_if_changed": 27.770998415213946,
+        "mean_delta_pp": 1.7,
+        "occurrences": {
+          "total": 35047,
+          "declarations": 24220,
+          "executable": 10827,
+          "declarations_pct": 69.10719890432847,
+          "executable_pct": 30.892801095671526
+        },
+        "distinct_text": {
+          "total": 977,
+          "declarations": 484,
+          "executable": 493,
+          "declarations_pct": 49.53940634595701,
+          "executable_pct": 50.46059365404299
+        },
+        "declaration_delta_pp": 19.56779255837146,
+        "mean_per_text": {
+          "declarations": 50.04132231404959,
+          "executable": 21.961460446247465
+        },
+        "all": {
+          "shorter": 2437,
+          "equal": 296,
+          "longer": 8,
+          "total": 2741,
+          "pct": {
+            "shorter": 88.90915724188253,
+            "equal": 10.79897847500912,
+            "longer": 0.2918642831083546
+          }
+        },
+        "covered": {
+          "shorter": 1724,
+          "equal": 296,
+          "longer": 8,
+          "total": 2028,
+          "pct": {
+            "shorter": 85.00986193293886,
+            "equal": 14.595660749506903,
+            "longer": 0.39447731755424065
+          }
+        },
+        "coverage_pct": 73.98759576796789
+      },
+      "fault": {
+        "benchmarks": {
+          "SIR-MULT": {
+            "programs": 6,
+            "versions": 74
+          },
+          "IntroClass-MULT": {
+            "programs": 6,
+            "versions": 14
+          }
+        },
+        "versions": 88,
+        "programs": 12,
+        "Programs": {
+          "delta_pp": 13.47,
+          "inspect_slicing_pct": 30.78,
+          "inspect_tarantula_pct": 17.31
+        },
+        "Bugs": {
+          "delta_pp": 0.38,
+          "inspect_slicing_pct": 21.6,
+          "inspect_tarantula_pct": 21.22
+        },
+        "program_mean_from_benchmarks": {
+          "slicing": 0.6922,
+          "tarantula": 0.8269
+        }
+      },
+      "specimin": {
+        "issues": 28,
+        "by_kind": {
+          "FP": 14,
+          "Cr": 14
+        },
+        "approximate": 25,
+        "exact": 26,
+        "approximate_pct": 89.28571428571429,
+        "exact_pct": 92.85714285714286,
+        "single_file": {
+          "shorter": [
+            "CF-691"
+          ],
+          "equal": [
+            "CF-4614"
+          ],
+          "longer": [
+            "NA-323",
+            "CF-689"
+          ],
+          "unpaired": [
+            "CF-577"
+          ]
+        },
+        "counts": {
+          "shorter": 1,
+          "equal": 1,
+          "longer": 2,
+          "unpaired": 1
+        },
+        "paired": 4,
+        "projects": 32,
+        "compile_failures": 13402,
+        "compile_pct": 72.96730338665107
+      },
+      "corex": {
+        "failures": 286,
+        "by_benchmark": {
+          "Defects4J": 278,
+          "LibRench": 8
+        },
+        "mean_steps_from_benchmarks": {
+          "trace": 33884.0,
+          "sync": 15469.0,
+          "corex": 665.0,
+          "inpress": 207.0
+        },
+        "subjects": 6,
+        "participants": 55,
+        "recall_pct": {
+          "corex": 97.66666666666667,
+          "inpress": 64.83333333333333
+        }
+      },
+      "thin": {
+        "thin": 173,
+        "traditional": 579,
+        "cases": 13,
+        "ratio": 3.346820809248555
+      }
+    }
+  },
+  "archive": {
+    "dataset": {
+      "doi": "10.5281/zenodo.7702888",
+      "delta": 4,
+      "license_in_readme": "CC BY 4.0 (data), MIT (code)",
+      "input_sha256": {
+        "d1.csv": "586cba870b5e492ceb748b3097b0ce042d9a23f3b2d7731c5599f63211a2c9c2",
+        "do.csv": "39e38449ae6aef04f65e7455a3ced0d8ef9ec4fb822cb1526b998812591029dd",
+        "w4-added-lines": "7eb2eb2351cda678a07d5419162fba3ef782bc16f3b757cf7fcb35246dcf89d6",
+        "qses_sizes.csv": "473556e97d7d72a93f2449932f074315204081e1741f0de2854536ab4620ab44",
+        "orbs_sizes.csv": "b3066e3c0e5a6b1f8079e98eced3a2dfd87260d78fa21948157143c9e4506363"
+      }
+    },
+    "programs": 62,
+    "pairs": 2741,
+    "totals": {
+      "original": 2700360,
+      "static": 1282946,
+      "qses": 1317993,
+      "orbs": 93842,
+      "qses_with_braces": 1900340
+    },
+    "mean_pct": {
+      "static": 48.26739117680452,
+      "qses": 49.87088187021412,
+      "orbs": 12.375151918184388
+    },
+    "mean_difference_pp": 1.6034906934095972,
+    "sensitivity_pct": {
+      "rounded_one_decimal": {
+        "static": 48.3,
+        "qses": 49.9,
+        "orbs": 12.4
+      },
+      "truncated_one_decimal": {
+        "static": 48.2,
+        "qses": 49.8,
+        "orbs": 12.3
+      },
+      "equal_program_weight": {
+        "static": 41.02622229056887,
+        "qses": 44.41026174815036,
+        "orbs": 27.34439769246461
+      },
+      "ratio_of_totals": {
+        "static": 47.51018382734154,
+        "qses": 48.80804781584678,
+        "orbs": 3.475166274126413
+      }
+    },
+    "additions": {
+      "total": 35047,
+      "zero": 1479,
+      "nonzero": 1262,
+      "mean_nonzero": 27.770998415213946,
+      "max": 872,
+      "brace_only": 582347,
+      "programs_all_zero": 10,
+      "programs_all_positive": 20
+    },
+    "declarations": {
+      "occurrences": {
+        "total": 35047,
+        "declaration": 23142,
+        "other": 11905,
+        "declaration_pct": 66.03132935771963
+      },
+      "unique_texts": {
+        "total": 977,
+        "declaration": 465,
+        "other": 512,
+        "declaration_pct": 47.59467758444217
+      }
+    },
+    "orbs_vs_qses": {
+      "all": {
+        "pairs": 2741,
+        "shorter": 2437,
+        "equal": 296,
+        "longer": 8,
+        "qses_total": 1317993,
+        "orbs_total": 93842
+      },
+      "nonempty_main": {
+        "pairs": 2028,
+        "shorter": 1724,
+        "equal": 296,
+        "longer": 8,
+        "qses_total": 743174,
+        "orbs_total": 93129
+      },
+      "empty_main_count": 713,
+      "longer_cases": [
+        "fasta7_cur_tid_168_expr",
+        "fft1_i_99_for",
+        "fft1_j2_97_expr",
+        "fft1_j_117_expr",
+        "fft1_j_121_expr",
+        "fft1_k_114_expr",
+        "fft1_k_118_expr",
+        "ndes_itmp_180_expr"
+      ]
+    },
+    "source_files": {
+      "qses": {
+        "files": 2741,
+        "unpaired": [],
+        "mismatches": 0,
+        "mismatches_by_program": {},
+        "file_minus_table_histogram": {},
+        "mismatches_with_braces": 0,
+        "nonempty_without_marker": 0,
+        "verified_empty_main": 0
+      },
+      "orbs": {
+        "files": 2753,
+        "unpaired": [
+          [
+            "bc__bc",
+            "bc_yyssp_1378_expr"
+          ],
+          [
+            "bc__bc",
+            "bc_yyssp_2511_expr"
+          ],
+          [
+            "bc__bc",
+            "bc_yyval_1540_expr"
+          ],
+          [
+            "bc__bc",
+            "bc_yyvsp_1379_expr"
+          ],
+          [
+            "bc__bc",
+            "bc_yyvsp_2510_expr"
+          ],
+          [
+            "indent__indent",
+            "indent_in_file_names_3363_expr"
+          ],
+          [
+            "indent__indent",
+            "indent_output_3544_expr"
+          ],
+          [
+            "indent__parse",
+            "parse_codebuf_495_expr"
+          ],
+          [
+            "indent__parse",
+            "parse_combuf_493_expr"
+          ],
+          [
+            "indent__parse",
+            "parse_di_stack_499_expr"
+          ],
+          [
+            "indent__parse",
+            "parse_labbuf_494_expr"
+          ],
+          [
+            "indent__parse",
+            "parse_parser_state_tos_487_expr"
+          ]
+        ],
+        "mismatches": 284,
+        "mismatches_by_program": {
+          "bc__bc": 17,
+          "bc__execute": 22,
+          "ed__main_loop": 21,
+          "indent__indent": 221,
+          "indent__parse": 3
+        },
+        "file_minus_table_histogram": {
+          "bc__bc": {
+            "-2": 1,
+            "-5": 2,
+            "1": 3,
+            "3": 1,
+            "7": 2,
+            "11": 1,
+            "-9": 1,
+            "-12": 2,
+            "14": 1,
+            "18": 1,
+            "2": 2
+          },
+          "bc__execute": {
+            "10": 1,
+            "7": 1,
+            "2": 6,
+            "47": 1,
+            "27": 1,
+            "3": 3,
+            "-5": 1,
+            "5": 2,
+            "17": 1,
+            "9": 2,
+            "6": 2,
+            "-3": 1
+          },
+          "ed__main_loop": {
+            "-1": 3,
+            "18": 1,
+            "-64": 1,
+            "4": 1,
+            "-22": 1,
+            "-77": 1,
+            "-39": 1,
+            "2": 1,
+            "26": 1,
+            "-2": 2,
+            "-68": 1,
+            "-37": 1,
+            "1": 3,
+            "20": 1,
+            "-18": 1,
+            "34": 1
+          },
+          "indent__indent": {
+            "1": 220,
+            "161": 1
+          },
+          "indent__parse": {
+            "12": 3
+          }
+        },
+        "mismatches_with_braces": 285,
+        "nonempty_without_marker": 310,
+        "verified_empty_main": 713
+      },
+      "orbs_vs_qses": {
+        "all": {
+          "pairs": 2741,
+          "shorter": 2432,
+          "equal": 297,
+          "longer": 12,
+          "qses_total": 1317993,
+          "orbs_total": 94217
+        },
+        "nonempty_main": {
+          "pairs": 2028,
+          "shorter": 1719,
+          "equal": 297,
+          "longer": 12,
+          "qses_total": 743174,
+          "orbs_total": 93504
+        },
+        "empty_main_count": 713,
+        "longer_cases": [
+          "fasta7_cur_tid_168_expr",
+          "fft1_i_99_for",
+          "fft1_j2_97_expr",
+          "fft1_j_117_expr",
+          "fft1_j_121_expr",
+          "fft1_k_114_expr",
+          "fft1_k_118_expr",
+          "indent_current_input_3526_expr",
+          "parse_l_code_546_expr",
+          "parse_l_com_544_expr",
+          "parse_l_lab_545_expr",
+          "ndes_itmp_180_expr"
+        ]
+      },
+      "changed_comparisons": [
+        "indent_current_input_3526_expr",
+        "indent_input_files_3362_expr",
+        "indent_output_3361_expr",
+        "parse_l_code_546_expr",
+        "parse_l_com_544_expr",
+        "parse_l_lab_545_expr"
+      ],
+      "different_physical_lengths": [
+        "execute_ch_1855_expr",
+        "indent_c_3178_expr"
+      ]
+    }
+  }
+}

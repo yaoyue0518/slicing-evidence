@@ -1,0 +1,9 @@
+变体,可执行,A,B,完整序列相同的输入数,拆箱警告
+原程序,True,True,True,200,True
+第 7 行用 p + 1,True,True,False,2,True
+第 2 行初值改为 12,True,False,True,100,True
+第 2 行去掉 @Nullable,True,True,True,200,False
+删除第 5 行,True,False,False,100,True
+删除第 4 行,False,False,False,—,目标已删除
+删除第 4 行，第 5 行改为 int p = 8;,True,False,True,100,目标已删除
+第 7 行用 p * i,True,False,False,0,True
