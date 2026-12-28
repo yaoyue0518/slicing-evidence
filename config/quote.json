@@ -1,0 +1,9 @@
+{
+  "n_min": 1,
+  "n_max": 100,
+  "trace": {
+    "vip": true,
+    "n": 3,
+    "occurrence": 2
+  }
+}

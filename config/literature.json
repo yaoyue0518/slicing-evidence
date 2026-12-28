@@ -1,0 +1,244 @@
+{
+  "papers": {
+    "agrawal": {
+      "number": 1,
+      "title": "Dynamic Program Slicing",
+      "url": "https://doi.org/10.1145/93542.93576"
+    },
+    "slicer": {
+      "number": 2,
+      "title": "Slicer4J: A Dynamic Slicer for Java",
+      "url": "https://doi.org/10.1145/3468264.3473123"
+    },
+    "corex": {
+      "number": 3,
+      "title": "CoReX: Context-Aware Refinement-Based Slicing for Debugging Regression Failures",
+      "url": "https://doi.org/10.1145/3744916.3764577"
+    },
+    "trajectory": {
+      "number": 4,
+      "title": "A trajectory-based strict semantics for program slicing",
+      "url": "https://doi.org/10.1016/j.tcs.2009.10.025"
+    },
+    "formal": {
+      "number": 5,
+      "title": "A formalisation of the relationship between forms of program slicing",
+      "url": "https://doi.org/10.1016/j.scico.2006.04.007"
+    },
+    "orbs": {
+      "number": 6,
+      "title": "ORBS: Language-Independent Program Slicing",
+      "url": "https://doi.org/10.1145/2635868.2635893"
+    },
+    "canfora": {
+      "number": 7,
+      "title": "Conditioned program slicing",
+      "url": "https://doi.org/10.1016/S0950-5849(98)00086-X"
+    },
+    "pdg": {
+      "number": 8,
+      "title": "The Program Dependence Graph and Its Use in Optimization",
+      "url": "https://doi.org/10.1145/24039.24041"
+    },
+    "field": {
+      "number": 9,
+      "title": "Field-sensitive program slicing",
+      "url": "https://doi.org/10.1016/j.jss.2023.111939"
+    },
+    "hall": {
+      "number": 10,
+      "title": "Automatic Extraction of Executable Program Subsets by Simultaneous Dynamic Program Slicing",
+      "url": "https://doi.org/10.1007/BF00873408"
+    },
+    "amorphous": {
+      "number": 11,
+      "title": "Amorphous Program Slicing",
+      "url": "https://doi.org/10.1109/WPC.1997.601266"
+    },
+    "sdg": {
+      "number": 12,
+      "title": "Interprocedural Slicing Using Dependence Graphs",
+      "url": "https://doi.org/10.1145/77606.77608"
+    },
+    "korel": {
+      "number": 13,
+      "title": "Dynamic program slicing",
+      "url": "https://doi.org/10.1016/0020-0190(88)90054-3"
+    },
+    "typeslice": {
+      "number": 14,
+      "title": "Static Program Reduction via Type-Directed Slicing",
+      "url": "https://doi.org/10.1145/3728968"
+    },
+    "ottenstein": {
+      "number": 15,
+      "title": "The Program Dependence Graph in a Software Development Environment",
+      "url": "https://doi.org/10.1145/800020.808263"
+    },
+    "rosay": {
+      "number": 16,
+      "title": "Speeding up Slicing",
+      "url": "https://doi.org/10.1145/193173.195287"
+    },
+    "soremekun": {
+      "number": 17,
+      "title": "Locating faults with program slicing: an empirical analysis",
+      "url": "https://doi.org/10.1007/s10664-020-09931-7"
+    },
+    "thin": {
+      "number": 18,
+      "title": "Thin Slicing",
+      "url": "https://doi.org/10.1145/1250734.1250748"
+    },
+    "qses": {
+      "number": 19,
+      "title": "An empirical evaluation of quasi-static executable slices",
+      "url": "https://doi.org/10.1016/j.jss.2023.111666"
+    },
+    "perses": {
+      "number": 20,
+      "title": "Perses: Syntax-Guided Program Reduction",
+      "url": "https://doi.org/10.1145/3180155.3180236"
+    },
+    "tip": {
+      "number": 21,
+      "title": "A Survey of Program Slicing Techniques",
+      "url": "https://www.franktip.org/pubs/jpl1995.pdf"
+    },
+    "weiser": {
+      "number": 22,
+      "title": "Program Slicing",
+      "url": "https://doi.org/10.1109/TSE.1984.5010248"
+    },
+    "nd": {
+      "number": 23,
+      "title": "Predictive Program Slicing via Execution Knowledge-Guided Dynamic Dependence Learning",
+      "url": "https://doi.org/10.1145/3643739"
+    },
+    "dd": {
+      "number": 24,
+      "title": "Simplifying and Isolating Failure-Inducing Input",
+      "url": "https://doi.org/10.1109/32.988498"
+    },
+    "zhang": {
+      "number": 25,
+      "title": "Precise Dynamic Slicing Algorithms",
+      "url": "https://doi.org/10.1109/ICSE.2003.1201211"
+    }
+  },
+  "groups": [
+    [
+      "语义与变换",
+      "观测投影、终止约定、语法限制",
+      [
+        "weiser",
+        "tip",
+        "formal",
+        "trajectory",
+        "amorphous"
+      ]
+    ],
+    [
+      "依赖表示与遍历",
+      "边的种类、调用匹配、字段粒度",
+      [
+        "thin",
+        "field",
+        "ottenstein",
+        "pdg",
+        "sdg",
+        "rosay"
+      ]
+    ],
+    [
+      "输入与执行实例",
+      "输入约束、轨迹、执行次数、预测目标",
+      [
+        "korel",
+        "agrawal",
+        "canfora",
+        "hall",
+        "zhang",
+        "slicer",
+        "nd"
+      ]
+    ],
+    [
+      "程序约简与验证",
+      "可执行性、失败谓词、诊断一致性",
+      [
+        "typeslice",
+        "orbs",
+        "qses",
+        "dd",
+        "perses"
+      ]
+    ],
+    [
+      "调试与故障定位",
+      "展示层次、排查顺序、汇总单位",
+      [
+        "soremekun",
+        "corex"
+      ]
+    ]
+  ],
+  "methods": [
+    [
+      "SDG",
+      "sdg",
+      "程序点、变量",
+      "按调用匹配回溯的节点",
+      "每条依赖路径是否可执行"
+    ],
+    [
+      "动态依赖图",
+      "agrawal",
+      "轨迹、执行实例",
+      "实际定义和使用关系",
+      "其他输入是否依赖相同语句"
+    ],
+    [
+      "薄切片",
+      "thin",
+      "目标值、依赖图",
+      "优先展示值的来源",
+      "分支为何选择该值"
+    ],
+    [
+      "CoReX",
+      "corex",
+      "两个版本、同一测试",
+      "分层展示对齐的轨迹",
+      "折叠部分能否从源码中删除"
+    ],
+    [
+      "ORBS",
+      "orbs",
+      "测试集、观测位置",
+      "通过序列比较的程序",
+      "测试之外的输入是否一致"
+    ],
+    [
+      "QSES",
+      "qses",
+      "同上，另给静态闭包",
+      "保留闭包并通过测试",
+      "是否达到最小规模"
+    ],
+    [
+      "Perses",
+      "perses",
+      "文法、失败谓词",
+      "仍触发指定失败的程序",
+      "是否因同一原因而失败"
+    ],
+    [
+      "类型导向切片",
+      "typeslice",
+      "目标元素、规则依赖",
+      "按规则保留检查结果",
+      "运行结果是否保持一致"
+    ]
+  ]
+}

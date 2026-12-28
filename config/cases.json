@@ -1,0 +1,59 @@
+{
+  "calls": {
+    "pairs": [
+      [
+        "rate",
+        "a"
+      ],
+      [
+        "tax",
+        "b"
+      ]
+    ],
+    "target": "a"
+  },
+  "union": {
+    "initial": 0,
+    "increments": [
+      1,
+      2
+    ],
+    "subtract_if_true": 1,
+    "subtract_if_false": 2
+  },
+  "greedy": {
+    "initial": 0,
+    "assign": 2,
+    "b": [
+      0,
+      1
+    ],
+    "c": [
+      1,
+      2
+    ],
+    "protect": [
+      "A"
+    ],
+    "order": [
+      "A",
+      "B",
+      "C"
+    ]
+  },
+  "prediction": {
+    "reference": [
+      "load",
+      "check",
+      "guard",
+      "select",
+      "step",
+      "read",
+      "cast",
+      "add",
+      "assign",
+      "emit"
+    ],
+    "omit_position": 3
+  }
+}

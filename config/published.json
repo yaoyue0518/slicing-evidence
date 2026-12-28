@@ -1,0 +1,131 @@
+{
+  "orbs": {
+    "url": "https://www.cs.loyola.edu/~binkley/papers/fse14.pdf#page=7",
+    "location": "Binkley et al. (2014), PDF pp. 7–8, Tables 2 and 3, §6.1–6.3, first two columns only",
+    "target": "Bash 4.2, arith.tests, expr.c:1393, val",
+    "files": {
+      "variables.c": {"physical": 4793, "sloc": 3509, "executable": 1590, "executed": 607},
+      "parse.y": {"physical": 6011, "sloc": 4531, "executable": 2393, "executed": 753}
+    },
+    "full": {
+      "observations": 80425, "deleted": 9417, "compilations": 42793, "executions": 5370,
+      "kept_sloc": {"variables.c": 578, "parse.y": 795}
+    },
+    "prefix": {
+      "observations": 100, "deleted": 9927, "compilations": 34947, "executions": 4362,
+      "kept_sloc": {"variables.c": 449, "parse.y": 422}
+    },
+    "reference": {
+      "physical": 10804, "extra_deleted": 510,
+      "full": {"physical_pct": 13, "sloc_pct": 17},
+      "prefix": {"physical_pct": 8, "sloc_pct": 11}
+    }
+  },
+  "qses": {
+    "url": "https://qstievenart.gitlab.io/pdfs/jss2023.pdf#page=12",
+    "location": "Stiévenart et al. (2023), author PDF pp. 10–12 (§4.1, RQ1) and pp. 16, 18 (RQ2), published counts",
+    "programs": 62, "slices": 2741, "unchanged": 1479, "max_added": 872,
+    "closure_sloc": 1282946, "qses_sloc": 1900340, "added_brace_lines": 582347,
+    "closure_mean_pct": 48.2, "qses_mean_pct": 49.9,
+    "occurrences": {"total": 35047, "declarations": 24220},
+    "distinct_text": {"total": 977, "declarations": 484},
+    "orbs_pairs": {"shorter": 2437, "equal": 296, "longer": 8},
+    "not_reached": 713,
+    "reference": {
+      "changed": 1262, "mean_added_if_changed": 28, "nonbrace_sloc": 1317993,
+      "occurrence_decl_pct": 69, "distinct_decl_pct": 49, "executable_occurrences": 10827,
+      "covered": {"total": 2028, "shorter": 1724, "equal": 296, "longer": 8},
+      "coverage_pct": 74
+    }
+  },
+  "fault": {
+    "url": "https://mpi-softsec.github.io/papers/EMSE21-slicing.pdf#page=35",
+    "location": "Soremekun et al. (2021), author PDF pp. 17–20, 35, Table 2 # Buggy Programs, §4.4, Table 10 MULT (unparenthesized)",
+    "benchmarks": {
+      "SIR-MULT": {
+        "versions": {"tcas": 37, "print_tokens": 3, "print_tokens2": 8, "tot_info": 18, "schedule": 4, "schedule2": 4},
+        "slicing": "0.8357", "tarantula": "0.8214"
+      },
+      "IntroClass-MULT": {
+        "versions": {"checksum": 1, "digits": 2, "grade": 5, "median": 2, "smallest": 1, "syllables": 3},
+        "slicing": "0.5487", "tarantula": "0.8324"
+      }
+    },
+    "Programs": {"slicing": "0.6922", "tarantula": "0.8269"},
+    "Bugs": {"slicing": "0.7840", "tarantula": "0.7878"},
+    "reference": {"versions": 88, "SIR-MULT": 74, "IntroClass-MULT": 14}
+  },
+  "specimin": {
+    "url": "https://kelloggm.github.io/martinjkellogg.com/papers/issta25-camera-ready.pdf#page=13",
+    "location": "Nguyen et al. (2025), PDF pp. 12–17, Table 1 (Kind and Pr.?), Table 2 (Output LoC, Preserved?), §6.5.1, §6.6",
+    "history": {
+      "FP": {
+        "both": ["JDK-8319461", "JDK-8288590", "NA-97", "NA-102", "NA-103", "NA-323", "NA-347", "CF-1291", "CF-3022", "CF-3619", "CF-4614", "CF-6077"],
+        "exact_only": ["NA-705"], "neither": ["CF-3032"]
+      },
+      "Cr": {
+        "both": ["NA-176", "NA-389", "NA-791", "CF-689", "CF-691", "CF-3020", "CF-3021", "CF-3850", "CF-6019", "CF-6030", "CF-6060", "CF-6282", "CF-6388"],
+        "exact_only": [], "neither": ["CF-577"]
+      }
+    },
+    "single_file": {
+      "CF-4614": {"specimin": 14, "perses": 14},
+      "NA-323": {"specimin": 27, "perses": 8},
+      "CF-577": {"specimin": null, "perses": 32},
+      "CF-689": {"specimin": 132, "perses": 90},
+      "CF-691": {"specimin": 151, "perses": 167}
+    },
+    "compilation": {
+      "projects": {"Defects4J": 16, "GitHub": 16},
+      "signatures": 49577, "compiled": 36175, "crashed": 7214, "uncompilable": 6188
+    },
+    "reference": {"issues": 28, "approximate": 25, "exact": 26, "projects": 32, "compile_pct": 73.0}
+  },
+  "corex": {
+    "url": "https://people.ece.ubc.ca/~mjulia/publications/2026_CoReX_ICSE.pdf#page=9",
+    "location": "Badihi & Rubin (2026), PDF pp. 5, 8–10, Table 1, Table 2 #Failures, Table 3 Avg. Size, Table 5 R (%)",
+    "failures": {
+      "Defects4J": {"D1": 23, "D2": 95, "D3": 49, "D4": 63, "D5": 26, "D6": 22},
+      "LibRench": {"Client-Libraries": 8}
+    },
+    "steps": {
+      "Defects4J": {"trace": 36025, "sync": 17156, "corex": 185, "inpress": 72},
+      "LibRench": {"trace": 31743, "sync": 13782, "corex": 1145, "inpress": 342},
+      "All": {"trace": 33884, "sync": 15469, "corex": 665, "inpress": 207}
+    },
+    "survey": {
+      "S1": {"participants": 9, "corex": 100, "inpress": 67},
+      "S2": {"participants": 9, "corex": 100, "inpress": 71},
+      "S3": {"participants": 9, "corex": 100, "inpress": 57},
+      "S4": {"participants": 9, "corex": 100, "inpress": 80},
+      "S5": {"participants": 10, "corex": 86, "inpress": 57},
+      "S6": {"participants": 9, "corex": 100, "inpress": 57}
+    },
+    "reference": {"participants": 55, "failures": 286, "recall_pct": {"corex": 98, "inpress": 65}}
+  },
+  "thin": {
+    "url": "https://manu.sridharan.net/files/pldi07.pdf#page=9",
+    "location": "Sridharan et al. (2007), PDF pp. 8–9, Table 2, Thin and Trad. (inspected statements)",
+    "cases": {
+      "nanoxml-1": {"thin": 12, "traditional": 32},
+      "nanoxml-2": {"thin": 25, "traditional": 113},
+      "nanoxml-3": {"thin": 29, "traditional": 123},
+      "nanoxml-4": {"thin": 12, "traditional": 33},
+      "nanoxml-5": {"thin": 35, "traditional": 156},
+      "nanoxml-6": {"thin": 12, "traditional": 52},
+      "jtopas-1": {"thin": 1, "traditional": 1},
+      "jtopas-2": {"thin": 2, "traditional": 2},
+      "ant-1": {"thin": 2, "traditional": 2},
+      "ant-2": {"thin": 4, "traditional": 5},
+      "ant-3": {"thin": 34, "traditional": 55},
+      "ant-4": {"thin": 3, "traditional": 3},
+      "xml-security-1": {"thin": 2, "traditional": 2}
+    },
+    "reference": {"ratio": 3.3}
+  },
+  "nd": {
+    "url": "https://aashishyadavally.github.io/assets/pdf/pub-fse2024.pdf#page=9",
+    "location": "Yadavally et al. (2024), PDF pp. 8–9, §5.1.3, §5.2.2, §5.3, Table 1, executable Python programs, B6",
+    "exact_match_pct": 81.3, "rouge_l_f1_pct": 95.4
+  }
+}
